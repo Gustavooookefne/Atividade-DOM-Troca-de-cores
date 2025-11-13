@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador e Manipulador de Cores</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Open+Sans:wght@400;700&family=Lato:wght@400;700&family=Montserrat:wght@400;700&family=Poppins:wght@400;700&family=Raleway:wght@400;700&family=Ubuntu:wght@400;700&family=Nunito:wght@400;700&family=Playfair+Display:wght@400;700&family=Merriweather:wght@400;700&family=Oswald:wght@400;700&family=Dancing+Script:wght@400;700&family=Pacifico&family=Lobster&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+      
+
+        <div class="counter-section">
+            <h2>Contador Interativo</h2>
+            <div class="counter-display">
+                <div class="counter-value" id="counterValue">0</div>
+            </div>
+            <div class="counter-buttons">
+                <button id="btnIncrease"> +  Aumentar</button>
+                <button id="btnDecrease"> -  Diminuir</button>
+            </div>
+        </div>
+
+        <div class="color-section">
+            <h1 id="titulo">Manipulador de Cores e Fontes</h1>
+            <p id="paragrafo">
+                Este é um parágrafo que pode ter sua cor e fonte alteradas dinamicamente. 
+                Experimente os botões abaixo para ver as transformações acontecerem em tempo real!
+            </p>
+            
+            <div class="buttons-grid">
+                <button id="btnBgColor"> Alterar Cor de Fundo</button>
+                <button id="btnTitleColor"> Alterar Cor do Título</button>
+                <button id="btnParaColor"> Alterar Cor do Parágrafo</button>
+                <button id="btnTitleFont"> Alterar Fonte do Título</button>
+                <button id="btnParaFont"> Alterar Fonte do Parágrafo</button>
+                <button id="btnAll" class="btn-all"> Alterar Tudo</button>
+            </div>
+        </div>
+    </div>
+    <script src="Script.js"></script>
+</body>
+</html>

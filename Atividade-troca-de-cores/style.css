@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #a9c726 100%);
+    min-height: 100vh;
+    padding: 20px;
+    transition: background-color 0.5s ease;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Seção do Contador */
+.counter-section {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.counter-section h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+.counter-display {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.counter-value {
+    font-size: 5em;
+    font-weight: bold;
+    color: #667eea;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.counter-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Seção do Manipulador de Cores */
+.color-section {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.color-section h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 2.5em;
+    transition: color 0.5s ease, font-family 0.3s ease;
+}
+
+.color-section p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 40px;
+    font-size: 1.2em;
+    line-height: 1.6;
+    transition: color 0.5s ease, font-family 0.3s ease;
+}
+
+.buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+button {
+    background: linear-gradient(135deg, #667eea 0%, #a9c726 100%);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+button:active {
+    transform: translateY(-1px);
+}
+
+.btn-all {
+    grid-column: 1 / -1;
+    background: linear-gradient(135deg, #667eea 0%, #a9c726 100%);
+    font-size: 1.3em;
+    padding: 20px;
+}
+
+.btn-all:hover {
+    box-shadow: 0 6px 20px rgba(245, 87, 108, 0.6);
+}
+
+@media (max-width: 768px) {
+    .counter-section, .color-section {
+        padding: 20px;
+    }
+
+    .counter-value {
+        font-size: 3.5em;
+    }
+
+    .color-section h1 {
+        font-size: 2em;
+    }
+
+    .color-section p {
+        font-size: 1em;
+    }
+
+    button {
+        font-size: 1em;
+        padding: 12px 20px;
+    }
+}
